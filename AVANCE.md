@@ -1,4 +1,4 @@
-# Avance · El sílabo universitario y el backward design · 2026-11-27
+# Avance · El sílabo universitario y el backward design · 2026-11-29
 
 Esta entrega es un avance: lo que sigue está detenido y llega en una entrega siguiente.
 
