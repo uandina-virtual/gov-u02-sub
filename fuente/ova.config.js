@@ -61,7 +61,7 @@ module.exports = {
 
     /* Los temas, sus títulos y las secciones de cada pantalla salen del DI (/ova-auditar-insumos
        y /ova-maquetar): «Tema 1» y «Tema 2» solo marcan el lugar. */
-    { id: 'tema1',        titulo: 'Backward design aplicado al sílabo universitario',                  tipo: 'tema',
+    { id: 'tema1',        titulo: '<i>Backward design</i> aplicado al sílabo universitario',                  tipo: 'tema',
       secciones: [ { titulo: 'Fundamentos del diseño en retrospectiva', ancla: 'tema1-1' },
                    { titulo: 'De las competencias a las experiencias de aprendizaje', ancla: 'tema1-2' } ] },
     { id: 'tema2',        titulo: 'Estructura y componentes del sílabo por competencias',                  tipo: 'tema',
